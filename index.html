@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="description" content="Merge weapons, auto-battle enemies, survive endless waves! A hyper-casual merge + survivor game.">
+  <title>Merge Survivors: Brainrot Edition</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- CrazyGames SDK -->
+  <script src="https://sdk.crazygames.com/crazygames-sdk-v3.js"></script>
+</head>
+<body>
+  <!-- Loading Screen -->
+  <div id="loader">
+    <div id="loader-inner">
+      <div id="loader-title">MERGE SURVIVORS</div>
+      <div id="loader-sub">BRAINROT EDITION</div>
+      <div id="loader-bar-outer"><div id="loader-bar-inner"></div></div>
+      <div id="loader-text">Loading...</div>
+    </div>
+  </div>
+
+  <!-- UI Buttons (HTML overlay for better mobile touch) -->
+  <button id="btn-mute" title="Toggle Sound">&#x1f50a;</button>
+  <button id="btn-fullscreen" title="Fullscreen">&#x26F6;</button>
+
+  <canvas id="game"></canvas>
+  <script src="game.js"></script>
+</body>
+</html>
